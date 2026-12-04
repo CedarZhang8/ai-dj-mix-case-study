@@ -1,0 +1,141 @@
+== residual alignment (processed stems) ==
+  weekend      -> warmup       residual   -0.0 ms  (sharpness  3.1)
+  warmup       -> mequedo      residual  -17.4 ms  (sharpness  1.5)
+  mequedo      -> rainpain     residual   -2.9 ms  (sharpness  1.8)
+  rainpain     -> weall        residual   -0.0 ms  (sharpness  4.2)
+  weall        -> leanon       residual   +0.7 ms  (sharpness  3.4)
+  leanon       -> painkiller   residual   -0.0 ms  (sharpness  3.8)
+  painkiller   -> muddy        residual  -10.2 ms  (sharpness  3.0)
+  tangerine    -> coldsignal   residual  -23.2 ms  (sharpness  1.9)
+  coldsignal   -> takemylove   residual   +0.0 ms  (sharpness  2.3)
+  takemylove   -> mhm          residual  +15.2 ms  (sharpness  2.3)
+  mhm          -> likethat     residual   -0.0 ms  (sharpness  3.3)
+  likethat     -> unz          residual   -0.0 ms  (sharpness  4.0)
+  unz          -> ratata       residual   -0.0 ms  (sharpness  3.4)
+  ratata       -> cockblocker  residual   -0.0 ms  (sharpness  3.5)
+  cockblocker  -> replica      residual   -0.0 ms  (sharpness  3.7)
+  replica      -> manila       residual   -0.0 ms  (sharpness  3.1)
+  sayyes       -> dnyl         residual   +0.7 ms  (sharpness  3.1)
+  dnyl         -> hero         residual   -0.0 ms  (sharpness  3.4)
+  hero         -> inmyarms     residual   -9.4 ms  (sharpness  2.7)
+  inmyarms     -> sorcerer     residual   -0.0 ms  (sharpness  3.0)
+  sorcerer     -> biff         residual   -0.0 ms  (sharpness  3.6)
+  scream       -> knowing      residual   -0.7 ms  (sharpness  4.8)
+  knowing      -> openwide     residual   -0.0 ms  (sharpness  3.7)
+  openwide     -> weekendmode  residual   -0.7 ms  (sharpness  3.8)
+  weekendmode  -> wtf          residual   -0.0 ms  (sharpness  2.3)
+  wtf          -> tapbye       residual   -0.0 ms  (sharpness  3.8)
+  pullme       -> beautiful    residual   -0.0 ms  (sharpness  4.7)
+  beautiful    -> raindrop     residual   -0.7 ms  (sharpness  4.0)
+  raindrop     -> shutgates    residual   -0.0 ms  (sharpness  3.4)
+  shutgates    -> billy        residual   -0.7 ms  (sharpness  3.4)
+== short-term loudness per 10 s (LUFS) ==
+  00:00 -25.2 | 00:10  -9.8 | 00:20  -8.9 | 00:30  -9.6 | 00:40  -8.6 | 00:50  -8.5 | 01:00  -8.8 | 01:10  -8.8
+  01:20  -9.6 | 01:30  -9.3 | 01:40  -9.5 | 01:50  -8.9 | 02:00  -9.1 | 02:10  -9.6 | 02:20  -9.8 | 02:30  -9.8
+  02:40  -9.9 | 02:50 -10.5 | 03:00 -10.1 | 03:10  -9.5 | 03:20  -9.9 | 03:30 -10.7 | 03:40 -10.2 | 03:50 -10.1
+  04:00  -9.7 | 04:10 -10.3 | 04:20 -12.2 | 04:30 -12.8 | 04:40 -11.7 | 04:50 -11.6 | 05:00 -10.7 | 05:10 -11.1
+  05:20 -11.1 | 05:30  -9.6 | 05:40 -10.5 | 05:50  -9.7 | 06:00 -10.0 | 06:10  -8.9 | 06:20  -9.6 | 06:30  -9.8
+  06:40  -9.9 | 06:50 -10.2 | 07:00 -10.2 | 07:10 -10.8 | 07:20  -9.9 | 07:30 -11.0 | 07:40 -11.3 | 07:50 -10.0
+  08:00 -10.4 | 08:10  -9.9 | 08:20 -10.4 | 08:30 -11.0 | 08:40 -10.5 | 08:50 -10.6 | 09:00  -8.6 | 09:10  -8.7
+  09:20  -8.7 | 09:30  -8.9 | 09:40  -8.6 | 09:50  -7.8 | 10:00  -8.8 | 10:10  -8.7 | 10:20  -9.6 | 10:30 -12.3
+  10:40 -11.0 | 10:50 -10.5 | 11:00  -9.2 | 11:10  -9.2 | 11:20  -9.1 | 11:30  -9.2 | 11:40 -10.5 | 11:50 -10.5
+  12:00 -10.3 | 12:10 -10.3 | 12:20  -9.9 | 12:30 -10.8 | 12:40 -10.0 | 12:50  -9.7 | 13:00  -9.6 | 13:10  -9.0
+  13:20  -8.5 | 13:30  -8.5 | 13:40  -8.0 | 13:50  -8.0 | 14:00  -8.7 | 14:10 -11.4 | 14:20 -10.1 | 14:30 -10.1
+  14:40  -9.6 | 14:50 -10.5 | 15:00 -12.8 | 15:10 -10.4 | 15:20 -10.1 | 15:30  -9.8 | 15:40  -9.8 | 15:50 -10.4
+  16:00 -10.3 | 16:10  -9.8 | 16:20  -9.5 | 16:30  -9.1 | 16:40 -11.2 | 16:50 -10.9 | 17:00  -9.5 | 17:10 -10.6
+  17:20  -9.8 | 17:30  -9.9 | 17:40  -9.3 | 17:50 -11.0 | 18:00 -10.1 | 18:10 -10.0 | 18:20 -10.8 | 18:30 -10.9
+  18:40 -10.4 | 18:50 -10.5 | 19:00  -9.4 | 19:10  -9.7 | 19:20 -10.0 | 19:30 -10.6 | 19:40 -10.1 | 19:50 -10.1
+  20:00 -10.2 | 20:10 -15.4 | 20:20 -12.1 | 20:30  -9.8 | 20:40 -11.0 | 20:50  -9.5 | 21:00 -10.7 | 21:10 -10.6
+  21:20  -8.8 | 21:30  -8.8 | 21:40  -8.8 | 21:50  -9.5 | 22:00  -9.5 | 22:10  -9.3 | 22:20  -9.2 | 22:30  -9.3
+  22:40 -10.3 | 22:50 -10.6 | 23:00 -10.2 | 23:10  -9.2 | 23:20  -9.9 | 23:30  -9.8 | 23:40 -10.9 | 23:50  -9.7
+  24:00  -9.3 | 24:10  -8.7 | 24:20  -9.0 | 24:30  -9.0 | 24:40  -9.4 | 24:50 -12.0 | 25:00 -10.7 | 25:10  -8.9
+  25:20  -9.0 | 25:30 -11.2 | 25:40  -9.9 | 25:50  -7.7 | 26:00  -8.2 | 26:10  -9.3 | 26:20  -9.0 | 26:30  -8.6
+  26:40  -8.4 | 26:50  -9.1 | 27:00  -8.8 | 27:10  -9.2 | 27:20  -9.1 | 27:30  -9.0 | 27:40  -9.1 | 27:50  -9.1
+  28:00 -10.8 | 28:10  -9.5 | 28:20  -9.2 | 28:30  -9.2 | 28:40 -12.4 | 28:50 -10.4 | 29:00  -9.5 | 29:10  -8.2
+  29:20  -8.3 | 29:30  -8.5 | 29:40 -17.5 | 29:50 -11.3 | 30:00  -9.8 | 30:10  -9.4 | 30:20  -9.8 | 30:30  -8.6
+  30:40  -8.6 | 30:50 -10.7 | 31:00 -11.0 | 31:10 -10.4 | 31:20 -10.1 | 31:30  -9.7 | 31:40  -9.6 | 31:50  -9.9
+  32:00  -9.7 | 32:10  -8.9 | 32:20  -9.1 | 32:30  -9.8 | 32:40 -10.2 | 32:50 -10.7 | 33:00 -10.2 | 33:10  -8.6
+  33:20  -8.0 | 33:30  -8.7 | 33:40  -9.0 | 33:50  -8.5 | 34:00  -8.4 | 34:10  -9.0 | 34:20  -8.5 | 34:30  -8.5
+  34:40  -8.8 | 34:50  -9.2 | 35:00  -9.6 | 35:10 -10.2 | 35:20 -10.1 | 35:30 -10.0 | 35:40  -9.8 | 35:50 -10.3
+  36:00 -10.3 | 36:10  -9.0 | 36:20  -8.5 | 36:30  -8.5 | 36:40  -9.0 | 36:50 -13.3 | 37:00  -9.8 | 37:10  -9.6
+  37:20  -9.4 | 37:30  -9.9 | 37:40  -9.9 | 37:50  -9.5 | 38:00  -9.6 | 38:10  -9.0 | 38:20  -9.1 | 38:30  -8.9
+  38:40  -9.6 | 38:50  -9.0 | 39:00  -8.9 | 39:10  -9.3 | 39:20  -9.9 | 39:30 -10.2 | 39:40  -9.2 | 39:50  -9.3
+  40:00  -9.2 | 40:10 -11.7 | 40:20  -9.5 | 40:30  -9.7 | 40:40  -9.9 | 40:50  -9.3 | 41:00  -9.0 | 41:10 -11.0
+  41:20 -11.9 | 41:30 -10.4 | 41:40 -10.7 | 41:50  -9.3 | 42:00  -9.3 | 42:10  -9.3 | 42:20  -8.8 | 42:30  -8.8
+  42:40  -8.5 | 42:50  -8.7 | 43:00  -9.6 | 43:10 -12.1 | 43:20 -10.8 | 43:30 -10.2 | 43:40 -10.0 | 43:50  -9.1
+  44:00  -9.7 | 44:10 -10.2
+== silences >= 0.3 s (below -45 dBFS) == [('0:00.0', 1.8), ('2:59.0', 1.85), ('15:10.6', 0.45), ('20:21.2', 0.45), ('20:23.9', 0.65), ('28:06.5', 0.9), ('42:18.9', 0.4), ('43:11.0', 0.3)]
+== peak -1.31 dBFS, clipped samples 0, duration 44.50 min
+== bass level around each take-over (dB, before | after) ==
+  02:04.3      weekend -> warmup        -21.4 |  -13.7
+  04:25.7       warmup -> mequedo       -31.8 |  -14.4
+  05:28.4      mequedo -> rainpain      -31.9 |  -15.0
+  06:31.9     rainpain -> weall         -30.3 |  -16.7
+  07:52.2        weall -> leanon        -53.5 |  -12.2
+  08:33.0       leanon -> painkiller    -34.4 |  -13.0
+  09:15.9   painkiller -> muddy         -17.0 |  -15.2
+  10:29.6        muddy -> tangerine     -41.4 |  -36.6  <-- weak bass after
+  11:42.0    tangerine -> coldsignal    -23.4 |  -12.7
+  12:49.3   coldsignal -> takemylove    -32.7 |  -11.7
+  14:22.6   takemylove -> mhm           -45.8 |  -13.4
+  16:11.4          mhm -> likethat      -17.3 |  -11.4
+  16:57.1     likethat -> unz           -30.6 |  -13.9
+  18:13.3          unz -> ratata        -21.8 |  -14.0
+  19:40.2       ratata -> cockblocker   -22.2 |  -11.6
+  20:29.6  cockblocker -> replica       -12.0 |  -11.9
+  22:03.5      replica -> manila        -42.6 |  -11.2
+  22:48.5       manila -> sayyes        -21.2 |  -37.1  <-- weak bass after
+  23:48.5       sayyes -> dnyl          -45.6 |  -12.8
+  25:02.6         dnyl -> hero          -38.9 |  -16.3
+  26:11.9         hero -> inmyarms      -29.2 |  -10.9
+  28:07.4     inmyarms -> sorcerer      -43.6 |  -11.5
+  29:09.7     sorcerer -> biff          -33.1 |  -11.9
+  29:39.6         biff -> scream        -29.2 |  -32.8  <-- weak bass after
+  32:07.5       scream -> knowing       -34.6 |  -10.2
+  33:07.2      knowing -> openwide      -44.4 |  -12.4
+  33:39.0     openwide -> weekendmode   -25.0 |  -11.6
+  35:08.2  weekendmode -> wtf           -33.4 |  -11.7
+  36:07.3          wtf -> tapbye        -38.5 |  -11.7
+  36:51.6       tapbye -> pullme        -24.0 |  -34.3  <-- weak bass after
+  37:30.3       pullme -> beautiful     -15.5 |  -12.2
+  38:43.3    beautiful -> raindrop      -35.5 |  -13.3
+  39:10.6     raindrop -> shutgates     -35.0 |  -12.2
+  40:45.0    shutgates -> billy         -40.6 |  -12.3
+  42:19.3        billy -> babamama      -17.3 |  -13.7
+00:00  Louis The Child, Icona Pop - Weekend
+02:04  GIGI D'AGOSTINO, Luca Noise - Warm up (Lento Violento & Astro Musico Mix)
+04:25  Daddy Yankee - Me Quedo
+05:28  Klinn - Rain and Pain
+06:31  Nonsens, Ericka Jane - We All
+07:52  Major Lazer, DJ Snake, MØ, CRNKN - Lean On (CRNKN Remix)
+08:32  Grabbitz - Pain Killer
+09:15  Sophie Powers - muddy
+10:29  Zedd, Bea Miller, ellis - Tangerine Rays
+11:41  Kira - Cold Signal
+12:49  TIC, Paperman - TAKE MY LOVE
+14:22  Manuel Riva, Eneli - Mhm Mhm (Sebastien Remix Edit)
+16:11  Curbi, Eleganto, Janet Livv - Like That
+16:57  SPECKTORS, Nonsens - Unz Unz
+18:13  La Fuente - Ratata
+19:40  Kim Petras - Cockblocker
+20:29  SixThema, Epiik - Replica
+22:03  Epiik - Manila (Original Mix)
+22:48  Lana Del Rey, Anyma - Say Yes To Heaven (Anyma Remix)
+23:48  David Tango - Don't Need You Love
+25:02  Grabbitz - Hero Pt. II
+26:11  ILLENIUM, HAYLA, KREAM - In My Arms (KREAM Remix)
+28:07  Natchi - Sorcerer
+29:09  BIFFGUYZ - Ешь после 6-ти
+29:39  will.i.am, Britney Spears - Scream & Shout
+32:07  360, Joel Fletcher - Knowing My Place
+33:07  Calvin Harris, Big Sean - Open Wide
+33:38  Gouttière - Week-end Mode
+35:08  SCRIPT - WTF
+36:07  JERIDE, 2S - TAP and BYE (feat. 2S)
+36:51  Matisse & Sadko, James French - Pull Me Through The Fire
+37:30  Kira - Beautiful Crime
+38:43  Marnik, Harris & Ford, Shibui - Raindrop (feat. Shibui)
+39:10  Joel Fletcher, MLBRN - Shut The Gates
+40:44  R3HAB, Sofiloud - Where's Billy_
+42:19  Kag Chuu, 灰蒙蒙 - 爸爸妈妈
+

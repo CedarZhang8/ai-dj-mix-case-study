@@ -1,0 +1,39 @@
+stage1: time-stretching 36 tracks
+  done in 7s
+  align ('weekend', 'warmup', np.float64(4.4), 3.3, True)
+  align ('warmup', 'mequedo', np.float64(-19.6), 1.5, False)
+  align ('mequedo', 'rainpain', np.float64(4.4), 1.8, False)
+  align ('rainpain', 'weall', np.float64(2.2), 4.1, True)
+  align ('weall', 'leanon', np.float64(0.7), 3.6, True)
+  align ('leanon', 'painkiller', np.float64(-2.9), 3.9, True)
+  align ('painkiller', 'muddy', np.float64(-10.9), 2.8, False)
+  align ('tangerine', 'coldsignal', np.float64(-6.5), 2.4, False)
+  align ('coldsignal', 'takemylove', 0.0, 2.3, False)
+  align ('takemylove', 'mhm', np.float64(14.5), 2.6, False)
+  align ('mhm', 'likethat', np.float64(18.9), 3.2, True)
+  align ('likethat', 'unz', np.float64(-8.7), 3.8, True)
+  align ('unz', 'ratata', np.float64(5.1), 3.2, True)
+  align ('ratata', 'cockblocker', np.float64(-31.9), 3.8, True)
+  align ('cockblocker', 'replica', np.float64(29.0), 4.0, True)
+  align ('replica', 'manila', np.float64(-2.2), 3.1, True)
+  align ('sayyes', 'dnyl', np.float64(4.4), 3.6, True)
+  align ('dnyl', 'hero', np.float64(-5.1), 3.5, True)
+  align ('hero', 'inmyarms', np.float64(1.5), 2.5, False)
+  align ('inmyarms', 'sorcerer', np.float64(-10.2), 3.1, True)
+  align ('sorcerer', 'biff', np.float64(16.7), 3.2, True)
+  align ('scream', 'knowing', np.float64(-2.2), 4.8, True)
+  align ('knowing', 'openwide', np.float64(-29.0), 3.5, True)
+  align ('openwide', 'weekendmode', np.float64(16.7), 3.5, True)
+  align ('weekendmode', 'wtf', np.float64(-2.2), 2.3, False)
+  align ('wtf', 'tapbye', np.float64(2.9), 3.7, True)
+  align ('pullme', 'beautiful', np.float64(1.5), 4.7, True)
+  align ('beautiful', 'raindrop', np.float64(1.5), 4.0, True)
+  align ('raindrop', 'shutgates', np.float64(-10.2), 3.5, True)
+  align ('shutgates', 'billy', np.float64(-6.5), 3.4, True)
+stage3: mixer + fx
+  summed, 44.5 min, peak 1.6 dBFS
+  loudness pass 0: pre -16.35 -> limited -10.09 LUFS
+  loudness pass 1: pre -16.35 -> limited -9.80 LUFS
+  loudness pass 2: pre -16.35 -> limited -9.67 LUFS
+  final: -9.67 LUFS, true peak -1.30 dBTP
+wrote output/comeon_mix.wav and output/comeon_mix.mp3 in 83s

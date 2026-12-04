@@ -1,0 +1,84 @@
+COMEON MIX — 36 tracks, 44:30, 混音速度 85 → 133 BPM，压轴跳到 172
+
+
+ACT I · Golden Hour（85→104 BPM）
+00:00  Louis The Child, Icona Pop - Weekend   [85 BPM · Em / 9A]
+        ↳ 低通滤波淡入开场 + riser → 冲击音
+02:04  GIGI D'AGOSTINO, Luca Noise - Warm up (Lento Violento & Astro Musico Mix)   [90 BPM · Gm / 6A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、乒乓回声尾
+04:25  Daddy Yankee - Me Quedo   [96 BPM · Cm / 5A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、混响甩尾、sub 重击
+05:28  Klinn - Rain and Pain   [99 BPM · D# / 5B]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、乒乓回声尾
+06:31  Nonsens, Ericka Jane - We All   [98 BPM · A# / 6B]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、乒乓回声尾
+07:52  Major Lazer, DJ Snake, MØ, CRNKN - Lean On (CRNKN Remix)   [100 BPM · Gm / 6A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、混响甩尾、噪声 riser、sub 重击、低通渐开
+08:32  Grabbitz - Pain Killer   [100 BPM · Gm / 6A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、混响甩尾、噪声 riser、sub 重击
+09:15  Sophie Powers - muddy   [104 BPM · G / 9B]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、乒乓回声尾
+
+ACT II · Twilight（110→122）
+10:29  Zedd, Bea Miller, ellis - Tangerine Rays   [110 BPM · Fm / 4A]
+        ↳ 混响冲刷过渡、高通扫频、回声+混响尾
+11:41  Kira - Cold Signal   [112 BPM · Fm / 4A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、乒乓回声尾、噪声 riser、sub 重击
+12:49  TIC, Paperman - TAKE MY LOVE   [122 BPM · A#m / 3A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、乒乓回声尾
+
+ACT III · Club（120→128）
+14:22  Manuel Riva, Eneli - Mhm Mhm (Sebastien Remix Edit)   [120 BPM · D / 10B]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、loop roll、混响甩尾、噪声 riser、sub 重击
+16:11  Curbi, Eleganto, Janet Livv - Like That   [127 BPM · D / 10B]
+        ↳ 16 小节 EQ 长混，低音交换、高通扫频、噪声 riser、sub 重击
+16:57  SPECKTORS, Nonsens - Unz Unz   [124 BPM · Em / 9A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、乒乓回声尾
+18:13  La Fuente - Ratata   [127 BPM · Em / 9A]
+        ↳ 16 小节 EQ 长混，低音交换、高通扫频
+19:40  Kim Petras - Cockblocker   [126 BPM · C / 8B]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、乒乓回声尾
+20:29  SixThema, Epiik - Replica   [128 BPM · Am / 8A]
+        ↳ 16 小节 EQ 长混，低音交换、高通扫频
+22:03  Epiik - Manila (Original Mix)   [128 BPM · Bm / 10A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、loop roll、drop 前静音、噪声 riser、sub 重击
+
+ACT IV · Heaven（情绪段）
+22:48  Lana Del Rey, Anyma - Say Yes To Heaven (Anyma Remix)   [127 BPM · F#m / 11A]
+        ↳ 混响冲刷过渡、高通扫频、回声+混响尾、低通渐开
+23:48  David Tango - Don't Need You Love   [130 BPM · Em / 9A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、乒乓回声尾
+25:02  Grabbitz - Hero Pt. II   [127 BPM · Em / 9A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、乒乓回声尾、sub 重击
+26:11  ILLENIUM, HAYLA, KREAM - In My Arms (KREAM Remix)   [129 BPM · Gm / 6A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、混响甩尾、sub 重击
+
+ACT V · Final Peak（128→133 → 172）
+28:07  Natchi - Sorcerer   [125 BPM · Gm / 6A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、drop 前静音、乒乓回声尾
+29:09  BIFFGUYZ - Ешь после 6-ти   [128 BPM · Gm / 6A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、乒乓回声尾
+29:39  will.i.am, Britney Spears - Scream & Shout   [130 BPM · Gm / 6A]
+        ↳ 回声甩出、乒乓回声尾
+32:07  360, Joel Fletcher - Knowing My Place   [128 BPM · D# / 5B]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、乒乓回声尾、sub 重击
+33:07  Calvin Harris, Big Sean - Open Wide   [128 BPM · Fm / 4A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、乒乓回声尾、噪声 riser、sub 重击
+33:38  Gouttière - Week-end Mode   [129 BPM · Fm / 4A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、乒乓回声尾
+35:08  SCRIPT - WTF   [130 BPM · Fm / 4A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、乒乓回声尾、噪声 riser、sub 重击
+36:07  JERIDE, 2S - TAP and BYE (feat. 2S)   [130 BPM · Fm / 4A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、乒乓回声尾、sub 重击
+36:51  Matisse & Sadko, James French - Pull Me Through The Fire   [128 BPM · C# / 3B]
+        ↳ 混响冲刷过渡、高通扫频、回声+混响尾
+37:30  Kira - Beautiful Crime   [132 BPM · C# / 3B]
+        ↳ 16 小节 EQ 长混，低音交换、高通扫频
+38:43  Marnik, Harris & Ford, Shibui - Raindrop (feat. Shibui)   [132 BPM · G#m / 1A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、loop roll、噪声 riser、sub 重击
+39:10  Joel Fletcher, MLBRN - Shut The Gates   [130 BPM · F#m / 11A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、乒乓回声尾、sub 重击
+40:44  R3HAB, Sofiloud - Where's Billy_   [133 BPM · F#m / 11A]
+        ↳ drop 互换（前奏切掉低频垫在下面，到点切换）、高通扫频、drop 前静音、乒乓回声尾、噪声 riser、sub 重击
+42:19  Kag Chuu, 灰蒙蒙 - 爸爸妈妈   [172 BPM · Em / 9A]
+        ↳ 唱片刹车 → 静音 → 直接砸进、sub 重击
