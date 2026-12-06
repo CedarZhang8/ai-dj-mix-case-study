@@ -13,7 +13,7 @@ DATA_DIR = os.path.join(ROOT, "data")
 
 ANALYSIS1 = os.path.join(WORK_DIR, "analysis")             # pass 1: tempo / first grid / bar maps
 ANALYSIS2 = os.environ.get("MIX_ANALYSIS_DIR", os.path.join(DATA_DIR, "analysis"))  # pass 2: consensus grid (shipped)
-DB_OVERRIDE = os.path.join(DATA_DIR, "db_override.json")   # manual downbeat decisions (see paper §4.3)
+DB_OVERRIDE = os.path.join(DATA_DIR, "db_override.json")   # manual downbeat decisions (see the paper, §3.2)
 CACHE = os.path.join(WORK_DIR, "cache")
 VIZ = os.path.join(WORK_DIR, "viz")
 TIMELINE = os.path.join(WORK_DIR, "timeline.json")

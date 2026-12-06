@@ -1,0 +1,55 @@
+798 band steps found; 751 are the songs' own arrangement (same step in the source); 53 to check:
+  4:16.51  STEP air  +29.4 dB          <- rise: intro (out of the freeze), verse, chorus, verse 2, chorus 2, bri  (source +25.0 dB)
+  4:29.77  STEP sub  +14.2 dB          <- loop roll on RISE's drum fill (50:3) in master beats, vocals not loope
+  4:32.09  STEP air  -21.0 dB          <- rise: vocals over the roll ('Win or die you'll / Prove yourself'), sho  (source -3.2 dB)
+  4:35.30  STEP sub  +12.4 dB          <- waytoolong: drop 31-46 (pitch play over 39-46), drums only 47-70 under  (source +1.5 dB)
+  6:31.00  STEP low  -17.5 dB          <- legends: intro over WTL drums (remix), verse+drop 24-51  (source -10.9 dB)
+  7:25.85  STEP air   +9.2 dB          <- legends: drop 2, bridge, build; double drop 104-119  (source +5.2 dB)
+  7:57.15  STEP sub  +38.4 dB          <- burn: double drop, break, verse 2, pre-chorus, chorus to 'It starts ri  (source +33.2 dB)
+  8:29.52  STEP low  -10.3 dB          <- burn: double drop, break, verse 2, pre-chorus, chorus to 'It starts ri  (source -4.8 dB)
+  8:31.56  STEP air  +11.2 dB          <- burn: double drop, break, verse 2, pre-chorus, chorus to 'It starts ri  (source +6.7 dB)
+  9:08.69  STEP air  +11.5 dB          <- dieforyou: 'Every-' pickup, snare build 40-43, drop 44-47 ('This could  (source +2.4 dB)
+  9:08.73  STEP low   +9.9 dB          <- dieforyou: 'Every-' pickup, snare build 40-43, drop 44-47 ('This could  (source +4.7 dB)
+  9:08.85  STEP high  +9.7 dB          <- dieforyou: 'Every-' pickup, snare build 40-43, drop 44-47 ('This could  (source +1.0 dB)
+  9:13.87  STEP low   +7.2 dB          <- dieforyou: 'Every-' pickup, snare build 40-43, drop 44-47 ('This could  (source +2.7 dB)
+  9:32.88  STEP low   -9.0 dB          <- ticking: chop 35-38, its own drums from the fill before 39, chorus, br  (source +0.2 dB)
+  9:36.67  STEP low   -7.3 dB          <- ticking: chop 35-38, its own drums from the fill before 39, chorus, br  (source -3.2 dB)
+  10:36.27  STEP low  -23.3 dB          <- ticking: chop 35-38, its own drums from the fill before 39, chorus, br  (source -9.6 dB)
+  10:36.78  STEP sub  +53.6 dB          <- ifthesun: drop 44-51 (the 'tonight' tail of bar 43 muted), chorus 52-5  (source +39.8 dB)
+  10:44.24  STEP low   -9.0 dB          <- ifthesun: drop 44-51 (the 'tonight' tail of bar 43 muted), chorus 52-5  (source -3.3 dB)
+  10:52.04  STEP low  +14.8 dB          <- ifthesun: drop 44-51 (the 'tonight' tail of bar 43 muted), chorus 52-5  (source +9.0 dB)
+  11:06.44  STEP low   -9.3 dB          <- ifthesun: drop 44-51 (the 'tonight' tail of bar 43 muted), chorus 52-5  (source -5.3 dB)
+  11:08.90  STEP low   -7.8 dB          <- ifthesun: drop 44-51 (the 'tonight' tail of bar 43 muted), chorus 52-5  (source -3.0 dB)
+  11:15.89  STEP sub  -11.4 dB          <- loop roll on 'tonight' 2 -> 1 -> 1/2 -> 1/4 -> 1/8 beat + HPF + echo (
+  11:16.86  STEP sub  -13.1 dB          <- loop roll on 'tonight' 2 -> 1 -> 1/2 -> 1/4 -> 1/8 beat + HPF + echo (
+  11:19.69  STEP low   -8.0 dB          <- loop roll on 'tonight' 2 -> 1 -> 1/2 -> 1/4 -> 1/8 beat + HPF + echo (
+  11:22.11  STEP mid  +15.4 dB          <- gods: 'Baby we're' 31, drop 32, chorus 2, bridge, 'Once you play GOD',  (source +2.2 dB)
+  11:40.24  STEP low  +13.9 dB          <- gods: 'Baby we're' 31, drop 32, chorus 2, bridge, 'Once you play GOD',  (source +9.3 dB)
+  12:40.13  STEP air  +37.4 dB          <- gods: 'Baby we're' 31, drop 32, chorus 2, bridge, 'Once you play GOD',  (source +31.8 dB)
+  13:25.80  STEP low  +20.8 dB          <- knowmyname: acapella pickup over the brake, chorus, rap, chorus 8-47  (source +5.1 dB)
+  13:25.83  STEP sub  +56.7 dB          <- knowmyname: acapella pickup over the brake, chorus, rap, chorus 8-47  (source +37.6 dB)
+  15:33.88  HOLE 0.51s -10.8 LU         <- knowmyname: last chorus, outro to 'Now y
+  15:34.56  STEP sub  +48.3 dB          <- scratch: baby
+  15:34.58  STEP high +14.0 dB          <- scratch: baby
+  15:34.58  STEP low  +20.6 dB          <- scratch: baby
+  15:34.60  STEP air  +11.9 dB          <- scratch: baby
+  15:36.18  STEP mid   -9.3 dB          <- scratch: tear
+  15:36.25  STEP low   -7.6 dB          <- scratch: tear
+  16:37.97  STEP low  +11.6 dB          <- fireagain: drop 24-31, verse 2, chorus 2, breakdown sung to the end of  (source +5.6 dB)
+  17:23.74  STEP sub   +7.9 dB          <- lastshot: intro under Fire Again's breakdown, verse, chorus, verse 2,   (source +0.1 dB)
+  17:26.62  STEP low  -10.8 dB          <- lastshot: intro under Fire Again's breakdown, verse, chorus, verse 2,   (source -6.6 dB)
+  17:49.63  STEP low   +7.5 dB          <- lastshot: intro under Fire Again's breakdown, verse, chorus, verse 2,   (source +0.8 dB)
+  18:15.40  STEP mid   -8.5 dB          <- lastshot: intro under Fire Again's breakdown, verse, chorus, verse 2,   (source -1.8 dB)
+  18:53.37  STEP sub   -9.2 dB          <- final build: loop roll of the Last Shot bed (no pitch rise: the wash a
+  18:57.94  STEP mid   -8.2 dB          <- final build: loop roll of the Last Shot bed (no pitch rise: the wash a
+  18:58.06  STEP high -10.3 dB          <- final build: loop roll of the Last Shot bed (no pitch rise: the wash a
+  18:58.15  STEP air  -11.4 dB          <- final build: loop roll of the Last Shot bed (no pitch rise: the wash a
+  19:21.90  STEP air  +13.0 dB          <- RISE chorus a cappella (+1 st) over the Worlds heavy section (combo 2)  (source -3.6 dB)
+drops (mix impact vs the incoming song's own impact at that moment):
+  4:35.23  Way Too Long drop            loudness  +0.8 LU, sub +11.0 dB, low  +1.8 dB   | song's own sub step there  +0.5 dB
+  7:27.18  Legends + Burn double drop   loudness  +0.9 LU, sub +35.8 dB, low  +5.5 dB   | song's own sub step there +27.1 dB
+  9:18.97  Die For You drop (after its snare build) loudness  -0.7 LU, sub +23.3 dB, low +16.8 dB   | song's own sub step there +17.9 dB
+  10:36.83  If The Sun drop              loudness  +1.3 LU, sub +55.5 dB, low +21.5 dB   | song's own sub step there +35.7 dB
+  11:23.78  GODS drop                    loudness  +1.9 LU, sub  -3.8 dB, low -14.2 dB   | song's own sub step there  -3.0 dB
+  15:36.23  Fire Again drop (after scratch) loudness  -2.3 LU, sub  +7.8 dB, low  -6.8 dB   | song's own sub step there  +3.3 dB
+  19:23.01  Worlds heavy + RISE vocals   loudness  +1.1 LU, sub +10.3 dB, low  +0.2 dB   | song's own sub step there +14.7 dB

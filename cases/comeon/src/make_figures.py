@@ -1,4 +1,4 @@
-"""Generate the figures used in paper/ (needs the rendered mix, timeline and, for some figures, the songs)."""
+"""Generate the COMEON figures used in the repo-level paper/ (needs the rendered mix, timeline and, for some figures, the songs)."""
 import os, sys, json, glob, re, subprocess, math
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -10,7 +10,7 @@ import soundfile as sf
 from scipy import signal
 
 ROOT = config.ROOT
-FIG = os.path.join(ROOT, "paper", "figures")
+FIG = os.path.join(ROOT, "..", "..", "paper", "figures", "comeon")   # repo-level paper/figures/comeon
 os.makedirs(FIG, exist_ok=True)
 plt.rcParams.update({"font.family": ["Arial Unicode MS", "DejaVu Sans"], "font.size": 10, "axes.spines.top": False,
                      "axes.spines.right": False, "figure.dpi": 150, "savefig.bbox": "tight"})

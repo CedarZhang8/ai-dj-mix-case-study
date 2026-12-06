@@ -1,0 +1,728 @@
+{
+ "items": [
+  {
+   "i": 0,
+   "label": "warriors: intro, verses, chorus, instrumental (free tempo)",
+   "start": 0,
+   "n": 5759460,
+   "info": {
+    "lag_ms": 0.0,
+    "n": 5759460
+   }
+  },
+  {
+   "i": 1,
+   "label": "spiral freeze of Warriors' last chord (C#m)",
+   "start": 5662440,
+   "n": 738737,
+   "info": {}
+  },
+  {
+   "i": 2,
+   "label": "rise: intro (out of the freeze), verse, chorus, verse 2, chorus 2, bridge, build to 50:3",
+   "start": 5739528,
+   "n": 6159051,
+   "info": {
+    "lag_ms": 0.0,
+    "n": 6159051
+   }
+  },
+  {
+   "i": 3,
+   "label": "rise: vocals over the roll ('Win or die you'll / Prove yourself'), short echo on 'self'",
+   "start": 11898579,
+   "n": 272072,
+   "info": {
+    "lag_ms": 0.0,
+    "n": 107633
+   }
+  },
+  {
+   "i": 4,
+   "label": "loop roll on RISE's drum fill (50:3) in master beats, vocals not looped",
+   "start": 11898579,
+   "n": 239192,
+   "info": {}
+  },
+  {
+   "i": 5,
+   "label": "riser on RISE roll",
+   "start": 11898579,
+   "n": 239186,
+   "info": {}
+  },
+  {
+   "i": 6,
+   "label": "Way Too Long lead phrase E D# C# | D# (31:2.75-32:3.25) laid on the dense roll",
+   "start": 12033121,
+   "n": 254133,
+   "info": {
+    "lag_ms": -1.45,
+    "n": 89694
+   }
+  },
+  {
+   "i": 7,
+   "label": "waytoolong: drop 31-46 (pitch play over 39-46), drums only 47-70 under Legends intro, final hit 71",
+   "start": 12137765,
+   "n": 3100675,
+   "info": {
+    "lag_ms": 0.0,
+    "n": 3100675
+   }
+  },
+  {
+   "i": 8,
+   "label": "pitch play: 'Legends' hot-cue melody G#m -> A",
+   "start": 12772470,
+   "n": 790116,
+   "info": {}
+  },
+  {
+   "i": 9,
+   "label": "riser into Legends",
+   "start": 13082170,
+   "n": 304016,
+   "info": {}
+  },
+  {
+   "i": 10,
+   "label": "legends: intro over WTL drums (remix), verse+drop 24-51",
+   "start": 13386186,
+   "n": 3855600,
+   "info": {
+    "lag_ms": 0.0,
+    "n": 3855600
+   }
+  },
+  {
+   "i": 11,
+   "label": "legends: drop 2, bridge, build; double drop 104-119",
+   "start": 17241786,
+   "n": 3667251,
+   "info": {
+    "lag_ms": 0.0,
+    "n": 3667251
+   }
+  },
+  {
+   "i": 12,
+   "label": "legends: bar 51's pads fade under bar 71 (bar 71 has none; the jump no longer drops them at once)",
+   "start": 17241786,
+   "n": 75600,
+   "info": {
+    "lag_ms": 0.0,
+    "n": 75600
+   }
+  },
+  {
+   "i": 13,
+   "label": "burn: double drop, drumless tail 'Down, down, down, down' into a dotted echo (Die For You's beat)",
+   "start": 19646366,
+   "n": 1717584,
+   "info": {
+    "lag_ms": -1.45,
+    "n": 1411201
+   }
+  },
+  {
+   "i": 14,
+   "label": "freeze: Burn's last 'down' held as a reverb pad under the change",
+   "start": 21040854,
+   "n": 480457,
+   "info": {}
+  },
+  {
+   "i": 15,
+   "label": "dieforyou: synths 37.5 under Burn's last 'down's, drums from Burn's end, voice from 39:3.7, build 40-43, drop 44-47, to the chop",
+   "start": 21001860,
+   "n": 1169811,
+   "info": {
+    "lag_ms": -11.61,
+    "n": 1169811
+   }
+  },
+  {
+   "i": 16,
+   "label": "riser on Die For You's build",
+   "start": 21503208,
+   "n": 222821,
+   "info": {}
+  },
+  {
+   "i": 17,
+   "label": "dieforyou: drums+bass under the chop, out one beat before Ticking's drop",
+   "start": 22171671,
+   "n": 570975,
+   "info": {
+    "lag_ms": -13.06,
+    "n": 417789
+   }
+  },
+  {
+   "i": 18,
+   "label": "dieforyou: mids/vocals in the chop (gated, last slice echoes into Ticking's chorus)",
+   "start": 22171671,
+   "n": 598828,
+   "info": {
+    "lag_ms": 2.9,
+    "n": 445642
+   }
+  },
+  {
+   "i": 19,
+   "label": "ticking: chop 35-38, its own drums from the fill before 39, chorus, breakdown 51-56, build-up 57-61 to 'it feels so right'",
+   "start": 22171671,
+   "n": 3142994,
+   "info": {
+    "lag_ms": 0.0,
+    "n": 2993482
+   }
+  },
+  {
+   "i": 20,
+   "label": "riser into If The Sun's drop",
+   "start": 24833472,
+   "n": 326219,
+   "info": {}
+  },
+  {
+   "i": 21,
+   "label": "ifthesun: drop 44-51 (the 'tonight' tail of bar 43 muted), chorus 52-59 to 'tonight'",
+   "start": 25159692,
+   "n": 1708030,
+   "info": {
+    "lag_ms": -2.9,
+    "n": 1708030
+   }
+  },
+  {
+   "i": 22,
+   "label": "loop roll on 'tonight' 2 -> 1 -> 1/2 -> 1/4 -> 1/8 beat + HPF + echo (combo 1)",
+   "start": 26867721,
+   "n": 371530,
+   "info": {}
+  },
+  {
+   "i": 23,
+   "label": "riser under roll",
+   "start": 26867721,
+   "n": 289972,
+   "info": {}
+  },
+  {
+   "i": 24,
+   "label": "gods: 'Baby we're' 31, drop 32, chorus 2, bridge, 'Once you play GOD', slip brake on 105",
+   "start": 27157693,
+   "n": 5439087,
+   "info": {
+    "lag_ms": 0.0,
+    "n": 5439087
+   }
+  },
+  {
+   "i": 25,
+   "label": "knowmyname: acapella pickup over the brake, chorus, rap, chorus 8-47",
+   "start": 32558459,
+   "n": 3106165,
+   "info": {
+    "lag_ms": 4.35,
+    "n": 3106165
+   }
+  },
+  {
+   "i": 26,
+   "label": "knowmyname: last chorus, outro to 'Now you know my...'",
+   "start": 35664633,
+   "n": 2626826,
+   "info": {
+    "lag_ms": 0.0,
+    "n": 2626826
+   }
+  },
+  {
+   "i": 27,
+   "label": "knowmyname: bar 48's bass decays under the a cappella bar 84 (no sudden loss of the low end at the jump)",
+   "start": 35664633,
+   "n": 115043,
+   "info": {
+    "lag_ms": 0.0,
+    "n": 115043
+   }
+  },
+  {
+   "i": 28,
+   "label": "scratch: baby",
+   "start": 38291429,
+   "n": 36000,
+   "info": {}
+  },
+  {
+   "i": 29,
+   "label": "scratch: tear",
+   "start": 38327429,
+   "n": 36000,
+   "info": {}
+  },
+  {
+   "i": 30,
+   "label": "fireagain: drop 24-31, verse 2, chorus 2, breakdown sung to the end of its line, then a very fast fade",
+   "start": 38363429,
+   "n": 3925800,
+   "info": {
+    "lag_ms": -2.9,
+    "n": 3628800
+   }
+  },
+  {
+   "i": 31,
+   "label": "lastshot: intro under Fire Again's breakdown, verse, chorus, verse 2, chorus 2 to 56",
+   "start": 41279429,
+   "n": 4104000,
+   "info": {
+    "lag_ms": 2.9,
+    "n": 4104000
+   }
+  },
+  {
+   "i": 32,
+   "label": "megamix hook: legends",
+   "start": 45572429,
+   "n": 283500,
+   "info": {
+    "lag_ms": 2.9,
+    "n": 135000
+   }
+  },
+  {
+   "i": 33,
+   "label": "megamix hook: rise",
+   "start": 45702929,
+   "n": 324000,
+   "info": {
+    "lag_ms": -2.9,
+    "n": 175500
+   }
+  },
+  {
+   "i": 34,
+   "label": "megamix hook: gods",
+   "start": 45882929,
+   "n": 261000,
+   "info": {
+    "lag_ms": 2.9,
+    "n": 112500
+   }
+  },
+  {
+   "i": 35,
+   "label": "megamix hook: ticking",
+   "start": 45986429,
+   "n": 283500,
+   "info": {
+    "lag_ms": -1.45,
+    "n": 135000
+   }
+  },
+  {
+   "i": 36,
+   "label": "megamix hook: burn",
+   "start": 46112429,
+   "n": 301501,
+   "info": {
+    "lag_ms": 0.0,
+    "n": 153001
+   }
+  },
+  {
+   "i": 37,
+   "label": "megamix hook: dieforyou",
+   "start": 46287929,
+   "n": 337500,
+   "info": {
+    "lag_ms": -1.45,
+    "n": 189000
+   }
+  },
+  {
+   "i": 38,
+   "label": "megamix hook: ifthesun",
+   "start": 46497179,
+   "n": 330751,
+   "info": {
+    "lag_ms": 0.0,
+    "n": 182251
+   }
+  },
+  {
+   "i": 39,
+   "label": "megamix hook: knowmyname",
+   "start": 46710929,
+   "n": 261000,
+   "info": {
+    "lag_ms": 1.45,
+    "n": 112500
+   }
+  },
+  {
+   "i": 40,
+   "label": "lastshot: 'Falling' pickup, instrumental chorus bed for the megamix",
+   "start": 45383429,
+   "n": 1296000,
+   "info": {
+    "lag_ms": 2.9,
+    "n": 1296000
+   }
+  },
+  {
+   "i": 41,
+   "label": "lastshot: bed continues (jump back to 91)",
+   "start": 46679429,
+   "n": 288000,
+   "info": {
+    "lag_ms": 2.9,
+    "n": 288000
+   }
+  },
+  {
+   "i": 42,
+   "label": "final build: loop roll of the Last Shot bed (no pitch rise: the wash after it stays in the chant's key)",
+   "start": 46967429,
+   "n": 369000,
+   "info": {}
+  },
+  {
+   "i": 43,
+   "label": "riser into the wash",
+   "start": 46967429,
+   "n": 288052,
+   "info": {}
+  },
+  {
+   "i": 44,
+   "label": "wash: Last Shot chord frozen into a big reverb",
+   "start": 47255481,
+   "n": 502740,
+   "info": {}
+  },
+  {
+   "i": 45,
+   "label": "downlifter into the wash",
+   "start": 47255481,
+   "n": 201599,
+   "info": {}
+  },
+  {
+   "i": 46,
+   "label": "worlds: a cappella chant 11-17, band enters 18-27, heavy 28-45 (vocals/mids made room for RISE)",
+   "start": 47336121,
+   "n": 2116800,
+   "info": {
+    "lag_ms": 0.0,
+    "n": 2116800
+   }
+  },
+  {
+   "i": 47,
+   "label": "RISE chorus a cappella (+1 st) over the Worlds heavy section (combo 2)",
+   "start": 48315897,
+   "n": 1182385,
+   "info": {
+    "lag_ms": -1.45,
+    "n": 1016065
+   }
+  },
+  {
+   "i": 48,
+   "label": "worlds: calm 154-163, final 164-175, outro to the end",
+   "start": 49452921,
+   "n": 1784160,
+   "info": {
+    "lag_ms": 0.0,
+    "n": 1784160
+   }
+  }
+ ],
+ "sections": [
+  [
+   0.0,
+   "Warriors - League of Legends / 2WEI, Edda Hayes"
+  ],
+  [
+   130.1480225988304,
+   "RISE - League of Legends / Mako, The Word Alive, The Glitch Mob"
+  ],
+  [
+   275.23276836151746,
+   "Way Too Long - Pudding_PD"
+  ],
+  [
+   303.54164048870575,
+   "Legends Never Die - League of Legends / Against the Current"
+  ],
+  [
+   447.1800284832377,
+   "Burn It All Down - League of Legends / PVRIS  (double drop with Legends Never Die)"
+  ],
+  [
+   475.8116074306842,
+   "Die For You - VALORANT / Grabbitz  (-1 semitone, D minor)"
+  ],
+  [
+   502.75897585181036,
+   "Ticking Away - VALORANT / Grabbitz, bbno$"
+  ],
+  [
+   570.5145496843556,
+   "If The Sun Burns Out Tonight - VALORANT / Grabbitz, Oli Sykes, Courtney LaPlante"
+  ],
+  [
+   615.8207140680603,
+   "GODS - League of Legends / NewJeans"
+  ],
+  [
+   738.2870548233956,
+   "Know My Name - League of Legends / True Damage feat. Sofía Reyes, VIC MENSA, Coco Jones, SOYEON"
+  ],
+  [
+   868.2863677270087,
+   "Fire Again - VALORANT / Ashnikko"
+  ],
+  [
+   936.041475933655,
+   "Last Shot - VALORANT / templuv, 347aidan"
+  ],
+  [
+   1071.552865917096,
+   "2026 World Championship Theme - League of Legends / Pentakill"
+  ]
+ ],
+ "events": [
+  [
+   128.3999999999616,
+   "冻结回声：Warriors 最后一个和弦冻住（C#m），RISE 的前奏从里面升起来"
+  ],
+  [
+   269.80903954794013,
+   "循环倍减：RISE build 末尾的鼓加花按主拍循环 1 拍 → 1/2 → 1/4 → 1/8，越切越密成军鼓滚奏，速度已经是 Way Too Long 的；人声不循环，只唱到 \"Prove yourself\"，后面只有越来越密的军鼓"
+  ],
+  [
+   272.8598870055774,
+   "Way Too Long 的主旋律第一句（E D# C# | D#，你说的 3213）提前铺在军鼓最密的地方，drop 落下时它在同一位置再出现"
+  ],
+  [
+   275.23276836151746,
+   "Way Too Long 的无人声 drop 落下"
+  ],
+  [
+   289.6251732146806,
+   "音调弹奏：\"Legends\" 一个字在 G#m 里弹旋律、半音爬升到 A，同时提速 133→140"
+  ],
+  [
+   303.54164048870575,
+   "Remix：Way Too Long 的鼓 + Legends 前奏（人声/钢琴）24 小节；鼓上的高通在 8 小节里慢慢放回，不再一下弹回"
+  ],
+  [
+   390.9702119174892,
+   "跳拍 51→71（两处 \"never die\" 尾音完全一致）"
+  ],
+  [
+   447.1800284832377,
+   "双重高潮：Legends 最后一段 drop + Burn 副歌，只留一条贝斯；后 8 小节交给 Burn"
+  ],
+  [
+   474.1273969043638,
+   "双重高潮结束，Burn 自己没有鼓的尾巴 \"Down, down, down, down\"：送进附点回声（间隔正好是 Die For You 的一拍），回声的节奏先把耳朵带到 95 BPM"
+  ],
+  [
+   477.11687058858246,
+   "最后一声 \"down\" 冻成一团混响垫在下面；Die For You 的合成器从低通 400 Hz 里慢慢升起（同为 D 小调）"
+  ],
+  [
+   477.4958179570046,
+   "Burn 唱完，Die For You 的四拍底鼓从 -16 dB 进来，低通继续打开（约 4 秒到全频）"
+  ],
+  [
+   482.3589758517547,
+   "Burn 的回声散掉后，Die For You 的男声才从它 build 的整句 \"Everything I know\" 开始；第 40–43 小节军鼓越打越密"
+  ],
+  [
+   492.65371269388805,
+   "Die For You 的无人声 drop"
+  ],
+  [
+   502.75897585181036,
+   "切音拼贴：Die For You 的底鼓和贝斯铺在 Ticking 的人声段下面；Ticking 的中高频和人声按 半小节 → 1 拍 → 1/2 → 1/4 → 1/8 拍 逐步加密切进来"
+  ],
+  [
+   512.2326600623625,
+   "Die For You 的鼓退出，最后一拍只剩 Ticking（它自己的加花和 \"Why\"），完全切进 Ticking"
+  ],
+  [
+   512.8642390097326,
+   "Ticking 自己的 drop 鼓点和贝斯进来"
+  ],
+  [
+   548.2326600624607,
+   "Ticking 的清唱段（没有鼓），速度在这里从 142.5 缓升到 146"
+  ],
+  [
+   558.1857825610291,
+   "Ticking 的 build-up：鼓回来，\"I want it more…\"，59–60 小节变成密集八分，61 小节贝斯撤掉"
+  ],
+  [
+   570.5145496843556,
+   "Ticking 唱完 \"right~\" 带回声，If The Sun 的 drop 落下"
+  ],
+  [
+   609.2453716022861,
+   "组合连招 1：循环从 \"tonight\" 这个词的开头起，2 拍 → 1 → 1/2 → 1/4 → 1/8 拍（与 v2 相同的主拍循环）+ 高通扫频 + 回声清场"
+  ],
+  [
+   617.4645496845038,
+   "GODS drop"
+  ],
+  [
+   738.2870548233956,
+   "滑音刹车：\"Baby we're\" 之后黑胶减速停下，Know My Name 清唱接上"
+  ],
+  [
+   808.7218312450932,
+   "跳拍 48→84：原第 48 小节的贝斯在第 84 小节清唱下面一小节内衰减（两小节和声相似度 0.96）"
+  ],
+  [
+   868.2863677270087,
+   "搓碟：Fire Again 的 drop 第一下重拍 baby + tear scratch，搓完直接进 drop"
+  ],
+  [
+   936.041475933655,
+   "Last Shot 的前奏轻轻垫在 Fire Again 清唱段下面（从 -9 dB 渐强），人声等 Fire Again 唱完才进"
+  ],
+  [
+   950.3067820560053,
+   "Fire Again 把 \"I'm caught inside of the fire again\" 唱完；它的乐器（包括这一小节最后一记底鼓）用半小节渐弱，带回声和混响，不再硬切"
+  ],
+  [
+   1029.1027004228986,
+   "跳拍 57→89，回顾 megamix 开始"
+  ],
+  [
+   1033.3884147086596,
+   "megamix：legends"
+  ],
+  [
+   1036.3475983821613,
+   "megamix：rise"
+  ],
+  [
+   1040.429231035267,
+   "megamix：gods"
+  ],
+  [
+   1042.776169810803,
+   "megamix：ticking"
+  ],
+  [
+   1045.633312667977,
+   "megamix：burn"
+  ],
+  [
+   1049.612904504755,
+   "megamix：dieforyou"
+  ],
+  [
+   1054.3578024639905,
+   "megamix：ifthesun"
+  ],
+  [
+   1059.2047412395536,
+   "megamix：knowmyname"
+  ],
+  [
+   1065.0210677702294,
+   "最后的 build：Last Shot 伴奏循环倍减 + 扫频（音量从伴奏原有电平起步）"
+  ],
+  [
+   1071.552865917096,
+   "build 之后不砸 drop：build 化成一团混响，接下来约 14 秒（混响 → 合唱 → 弦乐）都是平缓段，给耳朵一个喘息"
+  ],
+  [
+   1073.3814239161456,
+   "Worlds 主题曲自己的无伴奏合唱从混响里升起来（同调）"
+  ],
+  [
+   1082.981423916006,
+   "Worlds 的乐队进场"
+  ],
+  [
+   1095.5985667729653,
+   "组合连招 2：RISE 副歌人声（+1 半音）唱在 Worlds 重型段上，88.5 BPM 对 175 BPM 正好 1:2；\"Prove yourself and RISE RISE\""
+  ],
+  [
+   1121.3814239154472,
+   "跳拍 46→154：Worlds 的抒情段（和声与原第 46 小节一致）"
+  ],
+  [
+   1135.0957096295333,
+   "Worlds 终段（终曲）"
+  ]
+ ],
+ "tempo": [
+  [
+   0,
+   132.75
+  ],
+  [
+   624.9525,
+   132.75
+  ],
+  [
+   668.9525,
+   140.0
+  ],
+  [
+   944.9525,
+   140.0
+  ],
+  [
+   976.9525,
+   142.5
+  ],
+  [
+   1248.9524999999999,
+   142.5
+  ],
+  [
+   1266.9524999999999,
+   146.0
+  ],
+  [
+   1711.1475,
+   146.0
+  ],
+  [
+   1711.1975,
+   138.0
+  ],
+  [
+   2010.1475,
+   138.0
+  ],
+  [
+   2010.1975,
+   147.0
+  ],
+  [
+   2412.1975,
+   147.0
+  ],
+  [
+   2508.1475,
+   147.0
+  ],
+  [
+   2508.1975,
+   131.25
+  ]
+ ]
+}

@@ -1,0 +1,84 @@
+tonal balance: set median (dB rel. total) sub -5.3 bass -4.8 mud -10.4 mid -7.6 pres -12.8 air -18.2
+16 of 122 ten-second windows stand out:
+  0:00-0:10  Warriors                     muddy (mud +4.8), dull (air -18.4)
+  0:10-0:20  Warriors                     muddy (mud +6.5), dull (air -13.3), dull (pres -9.4)
+  0:20-0:30  Warriors                     muddy (mud +6.9), dull (air -12.8), dull (pres -9.4)
+  0:30-0:40  Warriors                     muddy (mud +5.8), dull (air -12.9), dull (pres -12.1)
+  0:40-0:50  Warriors                     muddy (mud +6.0), dull (air -13.6), dull (pres -7.4)
+  1:00-1:10  Warriors                     thin (bass -6.4)
+  2:10-2:20  RISE                         thin (bass -8.0), dull (air -10.7)
+  5:00-5:10  Legends Never Die            muddy (mud +5.3)
+  10:10-10:20  Ticking Away                 dull (air -13.7), dull (pres -8.1)
+  12:30-12:40  GODS                         muddy (mud +4.1), dull (air -39.6), dull (pres -17.1)
+  12:40-12:50  GODS                         muddy (mud +4.3)
+  19:00-19:10  2026 World Championship Them thin (bass -6.9), muddy (mud +5.7), dull (air -11.7)
+  19:10-19:20  2026 World Championship Them dull (air -20.5), dull (pres -7.0)
+  19:50-20:00  2026 World Championship Them dull (air -18.2)
+  20:00-20:10  2026 World Championship Them dull (air -10.5)
+  20:10-20:20  2026 World Championship Them dull (air -11.3)
+overlaps (two or more items audible in the same second):
+  2:08  warriors: intro, verses, chorus, instrumen -14.4 | spiral freeze of Warriors' last chord (C#m -26.1  
+  2:12  spiral freeze of Warriors' last chord (C#m -24.4 | rise: intro (out of the freeze), verse, ch -34.2  BASS CLASH low 33/35 dB
+  2:13  spiral freeze of Warriors' last chord (C#m -25.7 | rise: intro (out of the freeze), verse, ch -36.1  BASS CLASH low 28/33 dB
+  2:15  spiral freeze of Warriors' last chord (C#m -29.5 | rise: intro (out of the freeze), verse, ch -34.3  BASS CLASH low 26/30 dB
+  2:18  rise: intro (out of the freeze), verse, ch -33.0 | spiral freeze of Warriors' last chord (C#m -39.0  
+  4:31  loop roll on RISE's drum fill (50:3) in ma -14.0 | rise: vocals over the roll ('Win or die yo -22.4  
+  4:34  loop roll on RISE's drum fill (50:3) in ma -19.7 | Way Too Long lead phrase E D# C# | D# (31: -30.8  
+  5:03  waytoolong: drop 31-46 (pitch play over 39 -26.6 | legends: intro over WTL drums (remix), ver -34.0  
+  5:07  waytoolong: drop 31-46 (pitch play over 39 -25.3 | legends: intro over WTL drums (remix), ver -32.0  BASS CLASH low 31/35 dB
+  5:08  waytoolong: drop 31-46 (pitch play over 39 -25.4 | legends: intro over WTL drums (remix), ver -32.9  BASS CLASH low 34/32 dB
+  5:17  waytoolong: drop 31-46 (pitch play over 39 -17.8 | legends: intro over WTL drums (remix), ver -19.8  BASS CLASH low 52/47 dB
+  5:31  waytoolong: drop 31-46 (pitch play over 39 -16.9 | legends: intro over WTL drums (remix), ver -18.7  BASS CLASH low 53/48 dB
+  5:40  waytoolong: drop 31-46 (pitch play over 39 -23.6 | legends: intro over WTL drums (remix), ver -26.0  BASS CLASH low 42/42 dB
+  5:41  waytoolong: drop 31-46 (pitch play over 39 -24.3 | legends: intro over WTL drums (remix), ver -24.7  BASS CLASH low 39/42 dB
+  5:43  legends: intro over WTL drums (remix), ver -24.5 | waytoolong: drop 31-46 (pitch play over 39 -25.7  
+  7:25  legends: drop 2, bridge, build; double dro -18.6 | burn: double drop, break, verse 2, pre-cho -24.0  
+  7:40  legends: drop 2, bridge, build; double dro -17.7 | burn: double drop, break, verse 2, pre-cho -18.3  BASS CLASH low 52/51 dB
+  7:41  burn: double drop, break, verse 2, pre-cho -14.9 | legends: drop 2, bridge, build; double dro -23.5  
+  9:08  dieforyou: 'Every-' pickup, snare build 40 -22.8 | burn: double drop, break, verse 2, pre-cho -27.0  BASS CLASH low 40/41 dB
+  9:29  dieforyou: drums+bass under the chop, out  -17.8 | dieforyou: mids/vocals in the chop (gated, -22.5  
+  9:30  dieforyou: drums+bass under the chop, out  -17.9 | ticking: chop 35-38, its own drums from th -21.9  
+  9:32  dieforyou: drums+bass under the chop, out  -18.1 | ticking: chop 35-38, its own drums from th -20.5  BASS CLASH low 51/49 dB
+  9:33  dieforyou: drums+bass under the chop, out  -19.4 | ticking: chop 35-38, its own drums from th -20.3  BASS CLASH low 50/47 dB
+  9:37  dieforyou: drums+bass under the chop, out  -19.2 | ticking: chop 35-38, its own drums from th -20.9  BASS CLASH low 48/48 dB
+  9:38  ticking: chop 35-38, its own drums from th -21.6 | dieforyou: drums+bass under the chop, out  -25.1  BASS CLASH low 44/39 dB
+  11:15  ifthesun: drop 44-51 (the 'tonight' tail o -15.1 | loop roll on 'tonight' 2 -> 1 -> 1/2 -> 1/ -16.6  BASS CLASH low 51/53 dB
+  11:22  gods: 'Baby we're' 31, drop 32, chorus 2,  -19.6 | loop roll on 'tonight' 2 -> 1 -> 1/2 -> 1/ -31.1  
+  13:24  gods: 'Baby we're' 31, drop 32, chorus 2,  -19.8 | knowmyname: acapella pickup over the brake -29.6  
+  14:35  knowmyname: bar 48's bass decays under the -22.3 | knowmyname: last chorus, outro to 'Now you -23.2  
+  15:35  scratch: baby                              -10.6 | scratch: tear                              -12.2  BASS CLASH low 60/55 dB
+  16:43  fireagain: drop 24-31, verse 2, chorus 2,  -26.1 | lastshot: intro under Fire Again's breakdo -38.0  
+  16:50  fireagain: drop 24-31, verse 2, chorus 2,  -26.0 | lastshot: intro under Fire Again's breakdo -34.8  BASS CLASH low 33/32 dB
+  16:52  fireagain: drop 24-31, verse 2, chorus 2,  -27.8 | lastshot: intro under Fire Again's breakdo -36.5  BASS CLASH low 33/31 dB
+  16:53  fireagain: drop 24-31, verse 2, chorus 2,  -25.8 | lastshot: intro under Fire Again's breakdo -31.1  BASS CLASH low 32/37 dB
+  16:54  fireagain: drop 24-31, verse 2, chorus 2,  -25.3 | lastshot: intro under Fire Again's breakdo -32.0  BASS CLASH low 34/38 dB
+  16:55  fireagain: drop 24-31, verse 2, chorus 2,  -20.8 | lastshot: intro under Fire Again's breakdo -25.0  BASS CLASH low 48/45 dB
+  16:56  fireagain: drop 24-31, verse 2, chorus 2,  -20.8 | lastshot: intro under Fire Again's breakdo -24.3  BASS CLASH low 50/44 dB
+  18:15  lastshot: intro under Fire Again's breakdo -15.6 | lastshot: 'Falling' pickup, instrumental c -18.7  BASS CLASH low 50/52 dB
+  18:22  lastshot: 'Falling' pickup, instrumental c -17.2 | megamix hook: rise                         -23.0  
+  18:27  lastshot: 'Falling' pickup, instrumental c -16.3 | megamix hook: gods                         -25.4  
+  18:29  lastshot: 'Falling' pickup, instrumental c -17.2 | megamix hook: ticking                      -25.1  
+  18:32  lastshot: 'Falling' pickup, instrumental c -16.9 | megamix hook: burn                         -26.2  
+  18:36  lastshot: 'Falling' pickup, instrumental c -17.4 | megamix hook: dieforyou                    -24.5  
+  18:40  lastshot: 'Falling' pickup, instrumental c -16.6 | megamix hook: ifthesun                     -21.4  
+  18:46  lastshot: bed continues (jump back to 91)  -16.3 | megamix hook: knowmyname                   -20.7  
+  18:51  final build: loop roll of the Last Shot be -16.4 | lastshot: bed continues (jump back to 91)  -17.2  BASS CLASH low 54/50 dB
+  19:00  wash: Last Shot chord frozen into a big re -31.0 | worlds: a cappella chant 11-17, band enter -31.8  
+  19:01  worlds: a cappella chant 11-17, band enter -27.6 | wash: Last Shot chord frozen into a big re -33.3  BASS CLASH low 29/29 dB
+  19:02  worlds: a cappella chant 11-17, band enter -26.1 | wash: Last Shot chord frozen into a big re -36.7  BASS CLASH low 28/25 dB
+  19:22  worlds: a cappella chant 11-17, band enter -23.2 | RISE chorus a cappella (+1 st) over the Wo -23.3  BASS CLASH low 44/38 dB
+  19:47  worlds: a cappella chant 11-17, band enter -26.7 | worlds: calm 154-163, final 164-175, outro -28.5  BASS CLASH low 42/41 dB
+sections: short-term loudness (median of 3 s windows) and stereo correlation
+  0:00  Warriors                        -10.3 LUFS (set -9.4)  corr +0.42
+  2:10  RISE                            -10.2 LUFS (set -9.4)  corr +0.53
+  4:35  Way Too Long                     -9.4 LUFS (set -9.4)  corr +0.41
+  5:03  Legends Never Die               -10.1 LUFS (set -9.4)  corr +0.60
+  7:27  Burn It All Down                 -9.5 LUFS (set -9.4)  corr +0.61
+  9:08  Die For You                      -9.2 LUFS (set -9.4)  corr +0.72
+  9:29  Ticking Away                     -9.3 LUFS (set -9.4)  corr +0.68
+  10:36  If The Sun Burns Out Tonight     -8.8 LUFS (set -9.4)  corr +0.72
+  11:22  GODS                             -8.8 LUFS (set -9.4)  corr +0.42
+  13:24  Know My Name                     -8.3 LUFS (set -9.4)  corr +0.52
+  15:34  Fire Again                       -8.9 LUFS (set -9.4)  corr +0.78
+  16:42  Last Shot                       -10.0 LUFS (set -9.4)  corr +0.85
+  18:57  2026 World Championship Theme   -10.7 LUFS (set -9.4)  corr +0.51

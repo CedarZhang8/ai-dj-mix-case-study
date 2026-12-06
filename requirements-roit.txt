@@ -1,0 +1,6 @@
+# Extra packages for the ROIT case (stems + word timings) / ROIT 案例额外需要的包
+# Large downloads: torch ~139 MB wheel; on first use Demucs htdemucs_ft ~320 MB, Whisper small ~461 MB
+torch==2.15.0
+torchaudio==2.11.1
+demucs==4.1.0
+openai-whisper==20250625

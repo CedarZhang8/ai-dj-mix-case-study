@@ -1,0 +1,58 @@
+ROIT MIX v8 —— 英雄联盟 × 无畏契约
+时长 19:21 · -9.6 LUFS · 真峰值 -1.1 dBTP · 13 首
+
+ 0:00  ■ Warriors - League of Legends / 2WEI, Edda Hayes
+ 2:08     ▶ 冻结回声：Warriors 最后一个和弦冻住（C#m），RISE 的前奏从里面升起来
+ 2:10  ■ RISE - League of Legends / Mako, The Word Alive, The Glitch Mob
+ 4:29     ▶ 循环倍减：RISE build 末尾的鼓加花按主拍循环 1 拍 → 1/2 → 1/4 → 1/8，越切越密成军鼓滚奏，速度已经是 Way Too Long 的；人声不循环，只唱到 "Prove yourself"，后面只有越来越密的军鼓
+ 4:32     ▶ Way Too Long 的主旋律第一句（E D# C# | D#，你说的 3213）提前铺在军鼓最密的地方，drop 落下时它在同一位置再出现
+ 4:35  ■ Way Too Long - Pudding_PD
+ 4:35     ▶ Way Too Long 的无人声 drop 落下
+ 4:49     ▶ 音调弹奏："Legends" 一个字在 G#m 里弹旋律、半音爬升到 A，同时提速 133→140
+ 5:03  ■ Legends Never Die - League of Legends / Against the Current
+ 5:03     ▶ Remix：Way Too Long 的鼓 + Legends 前奏（人声/钢琴）24 小节；鼓上的高通在 8 小节里慢慢放回，不再一下弹回
+ 6:30     ▶ 跳拍 51→71（两处 "never die" 尾音完全一致）
+ 7:27  ■ Burn It All Down - League of Legends / PVRIS  (double drop with Legends Never Die)
+ 7:27     ▶ 双重高潮：Legends 最后一段 drop + Burn 副歌，只留一条贝斯；后 8 小节交给 Burn
+ 7:54     ▶ 双重高潮结束，Burn 自己没有鼓的尾巴 "Down, down, down, down"：送进附点回声（间隔正好是 Die For You 的一拍），回声的节奏先把耳朵带到 95 BPM
+ 7:55  ■ Die For You - VALORANT / Grabbitz  (-1 semitone, D minor)
+ 7:57     ▶ 最后一声 "down" 冻成一团混响垫在下面；Die For You 的合成器从低通 400 Hz 里慢慢升起（同为 D 小调）
+ 7:57     ▶ Burn 唱完，Die For You 的四拍底鼓从 -16 dB 进来，低通继续打开（约 4 秒到全频）
+ 8:02     ▶ Burn 的回声散掉后，Die For You 的男声才从它 build 的整句 "Everything I know" 开始；第 40–43 小节军鼓越打越密
+ 8:12     ▶ Die For You 的无人声 drop
+ 8:22  ■ Ticking Away - VALORANT / Grabbitz, bbno$
+ 8:22     ▶ 切音拼贴：Die For You 的底鼓和贝斯铺在 Ticking 的人声段下面；Ticking 的中高频和人声按 半小节 → 1 拍 → 1/2 → 1/4 → 1/8 拍 逐步加密切进来
+ 8:32     ▶ Die For You 的鼓退出，最后一拍只剩 Ticking（它自己的加花和 "Why"），完全切进 Ticking
+ 8:32     ▶ Ticking 自己的 drop 鼓点和贝斯进来
+ 9:08     ▶ Ticking 的清唱段（没有鼓），速度在这里从 142.5 缓升到 146
+ 9:18     ▶ Ticking 的 build-up：鼓回来，"I want it more…"，59–60 小节变成密集八分，61 小节贝斯撤掉
+ 9:30  ■ If The Sun Burns Out Tonight - VALORANT / Grabbitz, Oli Sykes, Courtney LaPlante
+ 9:30     ▶ Ticking 唱完 "right~" 带回声，If The Sun 的 drop 落下
+10:09     ▶ 组合连招 1：循环从 "tonight" 这个词的开头起，2 拍 → 1 → 1/2 → 1/4 → 1/8 拍（与 v2 相同的主拍循环）+ 高通扫频 + 回声清场
+10:15  ■ GODS - League of Legends / NewJeans
+10:17     ▶ GODS drop
+12:18  ■ Know My Name - League of Legends / True Damage feat. Sofía Reyes, VIC MENSA, Coco Jones, SOYEON
+12:18     ▶ 滑音刹车："Baby we're" 之后黑胶减速停下，Know My Name 清唱接上
+13:28     ▶ 跳拍 48→84：原第 48 小节的贝斯在第 84 小节清唱下面一小节内衰减（两小节和声相似度 0.96）
+14:28  ■ Fire Again - VALORANT / Ashnikko
+14:28     ▶ 搓碟：Fire Again 的 drop 第一下重拍 baby + tear scratch，搓完直接进 drop
+15:36  ■ Last Shot - VALORANT / templuv, 347aidan
+15:36     ▶ Last Shot 的前奏轻轻垫在 Fire Again 清唱段下面（从 -9 dB 渐强），人声等 Fire Again 唱完才进
+15:50     ▶ Fire Again 把 "I'm caught inside of the fire again" 唱完；它的乐器（包括这一小节最后一记底鼓）用半小节渐弱，带回声和混响，不再硬切
+17:09     ▶ 跳拍 57→89，回顾 megamix 开始
+17:13     ▶ megamix：legends
+17:16     ▶ megamix：rise
+17:20     ▶ megamix：gods
+17:22     ▶ megamix：ticking
+17:25     ▶ megamix：burn
+17:29     ▶ megamix：dieforyou
+17:34     ▶ megamix：ifthesun
+17:39     ▶ megamix：knowmyname
+17:45     ▶ 最后的 build：Last Shot 伴奏循环倍减 + 扫频（音量从伴奏原有电平起步）
+17:51  ■ 2026 World Championship Theme - League of Legends / Pentakill
+17:51     ▶ build 之后不砸 drop：build 化成一团混响，接下来约 14 秒（混响 → 合唱 → 弦乐）都是平缓段，给耳朵一个喘息
+17:53     ▶ Worlds 主题曲自己的无伴奏合唱从混响里升起来（同调）
+18:02     ▶ Worlds 的乐队进场
+18:15     ▶ 组合连招 2：RISE 副歌人声（+1 半音）唱在 Worlds 重型段上，88.5 BPM 对 175 BPM 正好 1:2；"Prove yourself and RISE RISE"
+18:41     ▶ 跳拍 46→154：Worlds 的抒情段（和声与原第 46 小节一致）
+18:55     ▶ Worlds 终段（终曲）

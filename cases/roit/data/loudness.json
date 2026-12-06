@@ -1,0 +1,54 @@
+{
+ "worlds2026": {
+  "integrated": -7.48,
+  "loud": -6.04
+ },
+ "burn": {
+  "integrated": -9.04,
+  "loud": -7.04
+ },
+ "dieforyou": {
+  "integrated": -7.51,
+  "loud": -6.4
+ },
+ "fireagain": {
+  "integrated": -6.05,
+  "loud": -4.96
+ },
+ "gods": {
+  "integrated": -7.31,
+  "loud": -6.08
+ },
+ "ifthesun": {
+  "integrated": -6.13,
+  "loud": -4.62
+ },
+ "knowmyname": {
+  "integrated": -6.84,
+  "loud": -5.41
+ },
+ "lastshot": {
+  "integrated": -6.38,
+  "loud": -5.11
+ },
+ "legends": {
+  "integrated": -7.61,
+  "loud": -5.43
+ },
+ "rise": {
+  "integrated": -6.88,
+  "loud": -5.36
+ },
+ "ticking": {
+  "integrated": -6.73,
+  "loud": -5.6
+ },
+ "warriors": {
+  "integrated": -8.95,
+  "loud": -7.74
+ },
+ "waytoolong": {
+  "integrated": -8.92,
+  "loud": -8.15
+ }
+}
